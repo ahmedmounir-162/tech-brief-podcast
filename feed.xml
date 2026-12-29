@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tech Brief &amp; Fluent</title>
+    <link>https://t.me/TechBriefAndFluent</link>
+    <language>en-us</language>
+    <copyright>© 2026 Tech Brief &amp; Fluent</copyright>
+    <lastBuildDate>Tue, 29 Dec 2026 14:28:06 +0000</lastBuildDate>
+    <atom:link href="https://ahmedmounir-162.github.io/tech-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Daily 4-minute global AI &amp; technology news briefing paired with a C1/C2 English Language Spotlight. Stay sharp on tech and upgrade your professional English every morning at 00:00 UTC. Join our Telegram community at https://t.me/TechBriefAndFluent. Disclosure: Audio narration is generated using AI voices; curated and edited by Tech Brief &amp; Fluent.</description>
+    <itunes:author>Tech Brief &amp; Fluent</itunes:author>
+    <itunes:summary>Daily 4-minute global AI &amp; technology news briefing paired with a C1/C2 English Language Spotlight. Stay sharp on tech and upgrade your professional English every morning at 00:00 UTC. Join our Telegram community at https://t.me/TechBriefAndFluent. Disclosure: Audio narration is generated using AI voices; curated and edited by Tech Brief &amp; Fluent.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Tech Brief &amp; Fluent</itunes:name>
+      <itunes:email>ahmedmounir_25@yahoo.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://ahmedmounir-162.github.io/tech-brief-podcast/cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning" />
+    </itunes:category>
+    <item>
+      <title>Claude Spyware Backlash and Three New 2027 iPhones (December 29, 2026)</title>
+      <description><![CDATA[<p><strong>Anthropic pulls a hidden device scanner, Apple lines up early-2027 iPhones, and Big Tech pays $295K to win over data center neighbors.</strong></p><p><strong>Today's Top 5 Tech &amp; AI Stories (December 29, 2026):</strong></p><ul><li><strong>[AI &amp; Tools]</strong> Anthropic Pulls Silent Claude Device-Scanning Module After Backlash</li><li><strong>[Apple]</strong> Apple Set to Launch Three More New iPhone Models in Early 2027</li><li><strong>[Big Tech]</strong> Big Tech Offers $295K Salaries to Win Over Data Center Neighbors</li><li><strong>[Chips &amp; Semiconductors]</strong> South Korea Emerges as New RTX 5090 Smuggling Route to China</li><li><strong>[Cybersecurity &amp; Privacy]</strong> BunkerBuster Linux Kernel Flaw Bypasses IPv6 Firewall Rules</li></ul><p><strong>Language Spotlight (C1/C2):</strong></p><ul><li><strong>fly under the radar:</strong> To go unnoticed and avoid public attention or scrutiny.</li><li><strong>win over:</strong> To persuade skeptical or hesitant people to support or trust you.</li><li><strong>ramp up:</strong> To noticeably increase the scale, speed, or intensity of an effort.</li><li><strong>shore up:</strong> To strengthen something vulnerable or protect it from failing.</li></ul><p>Get the daily visual card, interactive C1/C2 quiz, and VIP Study Sheet PDF on Telegram: <a href="https://t.me/TechBriefAndFluent">@TechBriefAndFluent</a>.</p><p><em>Disclosure: Audio narration is generated using AI voices; stories and vocabulary are curated by Tech Brief &amp; Fluent.</em></p>]]></description>
+      <guid isPermaLink="false">tech-brief-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 14:28:06 +0000</pubDate>
+      <enclosure url="https://ahmedmounir-162.github.io/tech-brief-podcast/episodes/tech-brief-2026-12-29.mp3" length="2152310" type="audio/mpeg" />
+      <itunes:duration>00:04:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
